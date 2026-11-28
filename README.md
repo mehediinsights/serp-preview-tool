@@ -5,6 +5,8 @@ A privacy-first, client-side SEO snippet editor. Preview approximate Google-styl
 **Live demo:** https://seo-snippet-preview.pages.dev/
 **Developer:** [Mehedi Hasan](https://mehedihasan.work/)
 
+**Optional professional help:** The developer also offers independent SEO audits and implementation through his [SEOLogicHQ seller profile on SEOClerks](https://www.seoclerk.com/user/SEOLogicHQ). This is a self-promotional service link; the preview tool remains free and requires no purchase.
+
 ## Features
 - Real-time preview, Unicode-aware character counts and approximate width guidance.
 - Desktop and mobile layouts, RTL text, keyboard controls and responsive design.
